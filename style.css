@@ -89,3 +89,24 @@ nav a{
     justify-content: center;
     align-items: center;
 }
+
+.section-about{
+    display: flex;
+    gap: 130px;
+}
+h2{
+    color: #9B287B;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+}
+.btn-about{
+    display: flex;
+    flex-direction: column;
+}
+#about{
+    padding-top: 70px;
+}
+.download{
+    padding-top: 20px;
+}
