@@ -110,3 +110,13 @@ h2{
 .download{
     padding-top: 20px;
 }
+.teddy{
+    display: flex;
+    gap: 200px;
+}
+.hire{
+    background-color: #011f4b;
+}
+.form-registration{
+    background-color: #FF9D9D;
+}
