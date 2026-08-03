@@ -173,40 +173,131 @@ h2{
 .fa-git-alt{
     Color: #F05032;
 }
+
 .container-project{
-    display: flex;
+    display:flex ;
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    padding: 16px;
-    background-color: aliceblue;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex-shrink: 1;
+}
+.project-card{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 600px;
+     background: #1a1a1a;
+  border: 1px solid #00f0ff;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    padding: 2px;
+    
+}
+.project-image{
+    width: 100%;
+    height: 440px;
+    overflow: hidden;
+}
+.project-image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    
+}
+.text-icon{
+    padding-top: 4px;
+    display: flex;
+    flex-direction: row;
     gap: 8px;
 }
-.project-container{
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-padding: 12px;
-border-radius: 12px;
-border:1px solid #075183;
-width: 260px;
-height: 500px;
-gap: 16px;
-background: #075183;
-
+.fa-list-check{
+    color: #48ACF0;
+} 
+.p {
+  display: inline-block;
+  padding: 2px 8px;        /* small size */
+  font-size: 12px;         /* tiny text */
+  border-radius: 8px;      /* soft corners */
+  background: rgba(255, 255, 255, 0.05); /* very subtle */
+  color: #ed7009;             /* low emphasis text */
+  margin-right: 6px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  border:1px solid #07a7ec;
+}
+.p-css{
+  display: inline-block;
+  padding: 2px 8px;        /* small size */
+  font-size: 12px;         /* tiny text */
+  border-radius: 8px;      /* soft corners */
+  background: rgba(255, 255, 255, 0.05); /* very subtle */
+  color: #07a7ec;             /* low emphasis text */
+  margin-right: 6px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+   border:1px solid #07a7ec;
+}.p-js{
+  display: inline-block;
+  padding: 2px 8px;        /* small size */
+  font-size: 12px;         /* tiny text */
+  border-radius: 8px;      /* soft corners */
+  background: rgba(255, 255, 255, 0.05); /* very subtle */
+  color: #eecf06;             /* low emphasis text */
+  margin-right: 6px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+   border:1px solid #07a7ec;
+}
+.p-down{
+ display: inline-block;
+  padding: 2px 8px;        /* small size */
+  font-size: 12px;         /* tiny text */
+  border-radius: 8px;      /* soft corners */
+  background: rgba(255, 255, 255, 0.05); /* very subtle */
+  color: #eecf06;             /* low emphasis text */
+  margin-right: 6px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+   border:1px solid #07a7ec;
+   margin-top: 4px;
+   margin-left: 8px;
 
 }
-.image{
-   width: 100%;
-   height: 175px;
-   border-radius: 12px;
-   
+.p-down a{
+    text-decoration: none;
+    text-transform: uppercase;
 }
-.image img{
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
+.text-down{
+     padding-top: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    padding-left: 28px;
+    padding-bottom: 12px;
+}
+.project-p{
+    color: white;
+    font-weight: normal;
+    font-family: Arial, Helvetica, sans-serif;
 
+}
+.hp{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    color: whitesmoke;
+}
+.fa-cloud{
+    color: white;
+}
+.fa-calculator{
+    color:#DE369D;
+}
+.pp{
+    text-align: center;
+    color: #07a7ec;
+    font-size: medium;
 }
