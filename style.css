@@ -1,12 +1,13 @@
 body{
 
-    background-color:black;
+    background-color:#0F172A;
     
 }
 .logo{
-    color: rgb(195, 4, 247);
+    color: #10B981;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bolder;
+    font-size: large;
 }
 header{
     display: flex;
@@ -28,11 +29,14 @@ nav a{
     font-weight: normal;
     color: rgb(65, 65, 229);
 }
+nav a:hover{
+    color: #10B981;
+}
 .btn{
     display: inline-block;
     text-decoration: none;
-   background-color: aqua;
-   color:rgb(195, 4, 247);
+   background-color: #10B981;
+   color:#D1D5DB;
    padding-bottom:25px;
    padding-left: 20px;
    padding-right: 20px;
@@ -61,11 +65,14 @@ nav a{
 }
 .hero{
     font-family: Arial, Helvetica, sans-serif;
-    font-weight: bold;
+    font-weight: lighter;
     color: white;
+    font-size:medium;
 }
 #hero-header{
-    color: #9B287B;
+    color: #10B981;
+    font-size: larger;
+    font-weight: bolder;
 }
 .hero-img{
     width: 300px;
@@ -76,29 +83,29 @@ nav a{
 
 }
 .header-hero{
-    color:#48ACF0 ;
+    color:#10B981 ;
     font-weight: bolder;
     font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
 }
-.body-hire{
-    background-color: #DE369D;
-}
-.form-v{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
+
 
 .section-about{
     display: flex;
     gap: 130px;
 }
+.about-h{
+    color:#10B981;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+}
 h2{
-    color: #9B287B;
+    color:#D1D5DB;
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bolder;
+    font-size: larger;
     gap: 4px;
 }
 .btn-about{
@@ -113,12 +120,12 @@ h2{
 }
 
 .skill{
-     color: #9B287B;
+     color:#D1D5DB ;
 }
 .skills{
-    font-size: large;
-    font-weight: bold;
-    color: #48ACF0;
+    font-size: medium;
+    font-weight: 400;
+    color:#D1D5DB;
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
     line-height: normal;
@@ -137,16 +144,17 @@ h2{
    
 }
 .skills-container{
-    background-color: #075183;
+    background-color: #1E293B;
     padding-left: 60px;
     padding-right: 8px;
     border-radius: 8px;
     flex: 1 1 300px;
+    color: #D1D5DB;
 
 }
 .skill-h{
     font-weight: bolder;
-    color: #DE369D;
+    color: #10B981;
     text-align: center;
 }
 .fa-brands.fa-html5{
@@ -188,13 +196,18 @@ h2{
     flex-direction: column;
     width: 300px;
     height: 600px;
-     background: #1a1a1a;
-  border: 1px solid #00f0ff;
+     background: #1E293B;
+  border: 1px solid #10B981;
     justify-content: center;
     align-items: center;
     border-radius: 12px;
     padding: 2px;
+    transition: all 0.3s ease;
     
+}
+.project-card:hover{
+ transform: translateY(8px);
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
 }
 .project-image{
     width: 100%;
@@ -223,11 +236,11 @@ h2{
   font-size: 12px;         /* tiny text */
   border-radius: 8px;      /* soft corners */
   background: rgba(255, 255, 255, 0.05); /* very subtle */
-  color: #ed7009;             /* low emphasis text */
+  color: #48ACF0;             /* low emphasis text */
   margin-right: 6px;
   letter-spacing: 0.5px;
   font-weight: 400;
-  border:1px solid #07a7ec;
+  border:1px solid ;
 }
 .p-css{
   display: inline-block;
@@ -239,18 +252,18 @@ h2{
   margin-right: 6px;
   letter-spacing: 0.5px;
   font-weight: 400;
-   border:1px solid #07a7ec;
+   border:1px solid #10B981;
 }.p-js{
   display: inline-block;
   padding: 2px 8px;        /* small size */
   font-size: 12px;         /* tiny text */
   border-radius: 8px;      /* soft corners */
   background: rgba(255, 255, 255, 0.05); /* very subtle */
-  color: #eecf06;             /* low emphasis text */
+  color: #48ACF0;             /* low emphasis text */
   margin-right: 6px;
   letter-spacing: 0.5px;
   font-weight: 400;
-   border:1px solid #07a7ec;
+   border:1px solid #10B981;
 }
 .p-down{
  display: inline-block;
@@ -258,16 +271,17 @@ h2{
   font-size: 12px;         /* tiny text */
   border-radius: 8px;      /* soft corners */
   background: rgba(255, 255, 255, 0.05); /* very subtle */
-  color: #eecf06;             /* low emphasis text */
+  color: #10B981;             /* low emphasis text */
   margin-right: 6px;
   letter-spacing: 0.5px;
   font-weight: 400;
-   border:1px solid #07a7ec;
+   border:1px solid #10B981;
    margin-top: 4px;
    margin-left: 8px;
 
 }
 .p-down a{
+    color: #10B981;
     text-decoration: none;
     text-transform: uppercase;
 }
@@ -280,15 +294,17 @@ h2{
     padding-bottom: 12px;
 }
 .project-p{
-    color: white;
+    color:#D1D5DB ;
     font-weight: normal;
+    font-size: small;
     font-family: Arial, Helvetica, sans-serif;
 
 }
 .hp{
     font-family: Arial, Helvetica, sans-serif;
-    font-weight: bolder;
-    color: whitesmoke;
+    font-weight: bold;
+    font-size: medium;
+    color: #10B981;
 }
 .fa-cloud{
     color: white;
@@ -331,15 +347,15 @@ h2{
     color: #DE369D;
 }
 .form{
-    background-color: #0f1f1a;
-  border:  1px solid  #00ffff;
+    background-color: #1E293B;
+  border:  1px solid  #10B981;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 12px;
     border-radius: 12px;
-    color: #eecf06;
+    color: whitesmoke;
     
 
     
@@ -357,9 +373,9 @@ h2{
 input {
   padding: 12px 20px;
   border-radius: 999px;
-   border:  1px solid  #00ffff;
-  background-color:#0f1f1a;
-  color: #fff;
+   border:  1px solid  #10B981;
+  background-color:whitesmoke;
+  color: black;
 }
 select {
   appearance: none;        /* removes default styling */
@@ -368,19 +384,19 @@ select {
   cursor: pointer;
   padding: 12px 20px;
   border-radius: 999px;
-   background-color:#0f1f1a;
-    border: 1px solid  #00ffff;
+   background-color:whitesmoke;
+    border: 1px solid  #10B981;
 }
 select option {
-  background-color: black;  /* force visible background */
+  background-color: #10B981;  /* force visible background */
   color: white;             /* dark text */
 }
 textarea {
   padding: 12px 20px;
   border-radius: 20px;      /* slightly less for textarea */
-   border:  1px solid  #00ffff;
-  background-color:#0f1f1a;
-  color: #fff;
+   border:  1px solid  #10B981;
+  background-color:whitesmoke;
+  color: black;
   outline: none;
   font-family: inherit;
 }
@@ -390,7 +406,7 @@ textarea {
 }
 
 footer{
-    background-color: #075183;
+    background-color: #10B981;
     color: #00ffff;
     display: flex;
     justify-content: space-evenly;
