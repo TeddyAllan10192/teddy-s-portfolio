@@ -432,3 +432,102 @@ footer{
 
 
 }
+@media (max-width: 768px) {
+
+    #hero {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    #hero-section {
+        padding-top: 80px;
+    }
+
+    .section-about {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-sec {
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .names-sec {
+        flex-direction: column;
+    }
+
+    .form {
+        width: 90%;
+    }
+
+    input,
+    select,
+    textarea {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav-a ul {
+        gap: 12px;
+        padding: 0;
+    }
+
+    #hero {
+        gap: 25px;
+        text-align: center;
+    }
+
+    .hero-img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .section-about {
+        align-items: center;
+    }
+
+    .container-skills {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .skills-container {
+        flex-basis: 100%;
+        padding-left: 15px;
+    }
+
+    .project-card {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .contact-sec {
+        margin: 10px;
+    }
+
+    .form {
+        width: 95%;
+    }
+
+    .submit {
+        width: 100%;
+    }
+}
