@@ -45,9 +45,19 @@ nav a:hover{
    font-family: Arial, Helvetica, sans-serif;
    font-weight: bold;
    height: 7px;
-    
+    transition: background-color 0.3s ease,
+    box-shadow 0.5s ease,
+    transform 0.2s ease,
+    color 0.2s ease-in-out;
 
 }
+.btn:hover{
+    background-color: #DE369D;
+      box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
+    transform: translateY(-10px);
+    color: #10B981;
+}
+
 #hero-section{
     padding-top: 150px;
 }
@@ -141,8 +151,10 @@ h2{
     padding-left: 32px;
     padding-right: 32px;
     row-gap: 8px;
+    
    
 }
+
 .skills-container{
     background-color: #1E293B;
     padding-left: 60px;
@@ -150,7 +162,13 @@ h2{
     border-radius: 8px;
     flex: 1 1 300px;
     color: #D1D5DB;
+    transition: transform 0.2ms ease,
+    box-shadow 0.2s ease;
 
+}
+.skills-container:hover{
+ transform: translateY(-4px);
+   box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
 }
 .skill-h{
     font-weight: bolder;
