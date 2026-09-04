@@ -5,9 +5,9 @@ body{
 }
 .logo{
     color: #10B981;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Space Grotesk", Helvetica, sans-serif;
     font-weight: bolder;
-    font-size: large;
+    font-size: 24px;
 }
 header{
     display: flex;
@@ -25,7 +25,7 @@ nav li{
 }
 nav a{
     text-decoration: none;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Space Grotesk", Helvetica, sans-serif;
     font-weight: normal;
     color: rgb(65, 65, 229);
 }
@@ -42,19 +42,19 @@ nav a:hover{
    padding-right: 20px;
    padding-top: 20px;
    border-radius: 68px;
-   font-family: Arial, Helvetica, sans-serif;
+   font-family: "Space Grotesk", Helvetica, sans-serif;
    font-weight: bold;
    height: 7px;
     transition: background-color 0.3s ease,
     box-shadow 0.5s ease,
-    transform 0.2s ease,
+    transform 0.2s ease-in-out,
     color 0.2s ease-in-out;
 
 }
 .btn:hover{
-    background-color: #DE369D;
-      box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
-    transform: translateY(-10px);
+    background-color:  rgb(65, 65, 229);
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.35);
+    transform: translateY(-8px);
     color: #10B981;
 }
 
@@ -73,15 +73,32 @@ nav a:hover{
     height: 100%;
     object-fit: cover;
 }
-.hero{
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: lighter;
-    color: white;
-    font-size:medium;
+.hero-p{
+    font-family: "Space Grotesk", Helvetica, sans-serif;
+    font-weight: bold;
+    color: whitesmoke;
+    font-size:2opx;
+    word-spacing: 4px;
+    line-height: 1.8;
+}
+.hero-i{
+    font-family: "Space Grotesk", Helvetica, sans-serif;
+    font-weight: bold;
+    color: rgb(65, 65, 229);
+    font-size:40px;
+    word-spacing: 4px;
+}
+.hero-ted{
+    font-family: "Space Grotesk", Helvetica, sans-serif;
+    font-weight: bold;
+    color: #10B981;
+    font-size:40px;
+    word-spacing: 4px;
 }
 #hero-header{
     color: #10B981;
-    font-size: larger;
+    font-family: "Space Grotesk",sans-serif;
+    font-size: 60px;
     font-weight: bolder;
 }
 .hero-img{
@@ -95,27 +112,29 @@ nav a:hover{
 .header-hero{
     color:#10B981 ;
     font-weight: bolder;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: larger;
+    font-family: "Space Grotesk",sans-serif;
+    font-size: 60px;
 }
 
 
 .section-about{
     display: flex;
+    padding-top: 40px;
     gap: 130px;
 }
 .about-h{
-    color:#10B981;
-    font-size: larger;
-    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(65, 65, 229);
+    font-size: 36px;
+    font-family: "Space Grotesk", Helvetica, sans-serif;
     font-weight: bolder;
+    letter-spacing: 2px;
 }
 h2{
-    color:#D1D5DB;
+    color: rgb(65, 65, 229);
     text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Space Grotesk", Helvetica, sans-serif;
     font-weight: bolder;
-    font-size: larger;
+    font-size: 36px;
     gap: 4px;
 }
 .btn-about{
@@ -123,24 +142,22 @@ h2{
     flex-direction: column;
 }
 #about{
-    padding-top: 70px;
+    padding-top: 90px;
 }
 .download{
     padding-top: 20px;
 }
 
-.skill{
-     color:#D1D5DB ;
-}
 .skills{
-    font-size: medium;
-    font-weight: 400;
-    color:#D1D5DB;
-    text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: normal;
-    
+     color:whitesmoke;
+     text-align: center;
 }
+#skill{
+    padding-top: 52px;
+    gap: 12px;
+}
+
+
 .container-skills{
     display: flex;
     flex-direction: row;
@@ -332,7 +349,7 @@ h2{
 }
 .pp{
     text-align: center;
-    color: #07a7ec;
+    color: whitesmoke;
     font-size: medium;
 }
 #contact{
