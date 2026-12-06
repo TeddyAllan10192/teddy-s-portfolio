@@ -168,6 +168,8 @@ nav a:hover{
     flex-direction: row;
     justify-content: space-around;
     gap: 120px;
+    margin-left: 40px;
+    margin-right: 40px;
 }
 .story1{
 display: flex;
